@@ -19,15 +19,6 @@ My background includes academic and project experience in analog circuit design,
 
 Projects will be added as they are developed and documented.
 
-| Project | Description | Status |
-|---|---|---|
-| Two-Stage OTA | CMOS operational transconductance amplifier | Planned |
-| LDO | Low-dropout voltage regulator | Planned |
-| Current-Sense Amplifier | Precision current-sensing amplifier | Planned |
-| StrongARM Comparator | Dynamic CMOS comparator | Planned |
-| Bandgap Reference | CMOS voltage reference | Planned |
-| SAR ADC | 8-bit successive approximation ADC | Planned |
-
 ## Previous Experience
 - Designed using Cadence Virtuoso in a 0.5 µm CMOS technology.
 - Transistor sizing, startup circuit design, and bias current analysis.
