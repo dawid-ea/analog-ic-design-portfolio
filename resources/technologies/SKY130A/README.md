@@ -1,20 +1,24 @@
 # SKY130A Technology Resources
 
-This directory contains shared technology-level resources for analog IC design projects implemented with the SKY130A PDK.
+## Overview
+
+This directory contains shared technology resources for analog and mixed-signal IC design projects implemented using the SKY130A PDK.
+
+These resources are intended to be reused across multiple projects, rather than being tied to a specific circuit.
 
 ## Contents
 
-- `device_characterization/` — reusable NMOS and PMOS characterization data, scripts, and plots.
-- `simulation_setup/` — shared simulation environment documentation and configuration guidance.
+- `simulation_setup/`: shared simulation environment and configuration documentation.
+- `device_characterization/`: transistor-level characterization data, scripts, and plots.
 
-## Scope
+## Technology
 
-These resources are intended to support multiple analog design projects, including the two-stage OTA, bandgap reference, and LDO.
+- PDK: SKY130A
+- Simulation environment: IIC-OSIC-TOOLS
+- Circuit simulator: ngspice
 
-The device characterization covers multiple channel lengths, drain-source bias conditions, process corners, and temperatures. Its results are intended for reuse within the characterized operating ranges and the specific SKY130A models used.
+## Reusability
 
-## Simulation Environment
+The characterization and simulation resources provide a common foundation for the portfolio projects, including the OTA, bandgap reference, LDO, comparator, and current-sense circuits.
 
-The characterization was performed using the project's IIC-OSIC-TOOLS environment, SKY130A PDK, and ngspice.
-
-Refer to the subdirectory documentation for details about the simulation setup, characterization methodology, and generated datasets.
+All results must be interpreted within the models, operating conditions, and ranges documented in the corresponding resources.
