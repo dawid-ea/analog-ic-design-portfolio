@@ -1,4 +1,3 @@
-
 # SKY130A Device Characterization
 
 ## Overview
