@@ -1,19 +1,32 @@
+## Dataset download
 
-# Characterization Data
+The complete SKY130A gm/ID characterization dataset is distributed through GitHub Releases.
 
-The SKY130A gm/ID lookup table datasets are distributed as downloadable assets through the GitHub Releases section of this repository.
+**[Download SKY130A gm/ID Characterization v1.0](https://github.com/dawid-ea/analog-ic-design-portfolio/releases/tag/sky130A-gmid-v1.0)**
 
-## Dataset Contents
+### Release contents
 
-- Nominal NFET and PFET lookup tables.
-- PVT lookup tables covering the characterized process corners and temperatures.
+The release contains 32 NumPy `.npz` lookup-table files:
 
-## File Format
+- **2 nominal datasets:** NFET and PFET, TT corner, 27 °C.
+- **30 PVT datasets:** NFET and PFET, covering five process corners and three temperatures.
 
-Lookup tables are provided in NumPy compressed archive format (`.npz`).
+PVT datasets use the `pvt_` filename prefix to distinguish them from nominal datasets.
 
-## Usage
+### Loading a dataset
 
-Download the required dataset from the corresponding GitHub Release and load it using Python and NumPy.
+The lookup tables can be loaded using Python and NumPy:
 
-The datasets are generated using the scripts documented in the `scripts/` directory.
+```python
+import numpy as np
+
+lut = np.load("nfet_01v8_tt_27.npz")
+
+print(lut.files)
+```
+
+The returned `NpzFile` object provides access to the arrays stored in the dataset.
+
+### Versioning
+
+The dataset is distributed as a versioned GitHub Release. This keeps the characterization data separate from the source code and documentation while providing a stable download point.
