@@ -1,5 +1,13 @@
-# Projects
+# Analog IC Design Projects
 
-This directory contains analog and mixed-signal IC design projects.
+This section collects analog and mixed-signal integrated circuit design projects, covering circuit architecture, transistor-level design, simulation, physical implementation, and verification.
 
-Each project is organized in a dedicated directory and includes design specifications, schematics, simulation results, verification reports, and layout documentation where applicable.
+## Projects
+
+### Two-Stage OTA
+A two-stage Miller-compensated operational transconductance amplifier designed in the SKY130A technology.
+
+### Beta-Multiplier Current Reference
+A CMOS beta-multiplier current reference designed using the ON Semiconductor (formerly AMI) 0.5 µm 2P3M technology. The project includes bias generation, a PMOS cascode current mirror, startup circuitry, custom layout, and post-layout verification.
+
+
