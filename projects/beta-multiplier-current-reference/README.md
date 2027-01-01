@@ -17,17 +17,17 @@ The laboratory design kit was provided by North Carolina State University.
 - **Device models:** BSIM3 SPICE models, `n8bn` run
 - **Design rules:** MOSIS scalable CMOS rules (SCMOS / SCMOS_SUBM)
 
-## EDA Tools and Workflow
+### EDA Tools and Workflow
 
-The design and physical implementation were carried out using **Cadence Virtuoso**.
+The design was developed using the following tools:
 
-- **Cadence Virtuoso:** Schematic capture, circuit design, layout implementation, and simulation environment.
-- **Assura DRC:** Design Rule Check.
-- **Assura LVS:** Layout Versus Schematic verification.
-- **Assura EXT:** Parasitic extraction from the physical layout.
-
-The technology-specific verification and extraction files were provided as part of the laboratory design environment.
-
+- **Cadence Virtuoso** – schematic capture, circuit design, layout implementation, and simulation environment.
+- **Cadence Spectre** – circuit simulation.
+- **Cadence Assura** – physical verification and extraction:
+  - DRC (Design Rule Check)
+  - LVS (Layout Versus Schematic)
+  - EXT (Parasitic Extraction)
+    
 ## Circuit Architecture
 
 The implemented circuit consists of:
