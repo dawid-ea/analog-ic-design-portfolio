@@ -59,6 +59,10 @@ The physical layout uses matching-oriented techniques, including:
 - Multiple contacts to improve electrical connections.
 - Extracted layout view for post-layout simulation.
 
+### Physical Layout
+
+![Beta-Multiplier layout](layout/layout.png)
+
 ## Simulation Results
 
 Simulations were performed using Cadence Spectre.
