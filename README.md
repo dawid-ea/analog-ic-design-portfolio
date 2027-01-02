@@ -19,7 +19,7 @@ My background includes academic and project experience in analog circuit design,
 
 Projects will be added as they are developed and documented.
 
-## Previous Experience: Beta-Multiplier Current Reference
+## Beta-Multiplier Current Reference (Previous Experience from University coursework) 
 
 **Technology:** ON Semiconductor (AMI) 0.5 µm CMOS
 
