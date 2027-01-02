@@ -30,6 +30,10 @@ The design workflow used the following tools:
 
 ## Circuit Architecture
 
+### Schematic
+
+![Beta-Multiplier schematic](schematic/schematic_virtuoso.png)
+
 The implemented circuit is based on a beta-multiplier current reference.
 
 The design includes:
