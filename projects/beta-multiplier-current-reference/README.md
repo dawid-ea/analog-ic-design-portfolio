@@ -2,85 +2,123 @@
 
 ## Overview
 
-Design and physical implementation of a CMOS beta-multiplier current reference as part of the **Analog Integrated Circuits** course at **Politecnico di Torino** using **Cadence Virtuoso**.
+Design and physical implementation of a CMOS beta-multiplier current reference as part of the Analog Integrated Circuits course at Politecnico di Torino using Cadence Virtuoso. 
 
-The project includes transistor-level circuit design, bias generation, a PMOS cascode current mirror, startup circuitry, custom layout, physical verification, and post-layout analysis.
+The project covers circuit design, schematic-level simulation, physical layout implementation, post-layout simulation, and layout-versus-schematic verification.
 
 ## Technology and Design Environment
 
-The project was designed using the **ON Semiconductor (formerly AMI) 0.5 µm CMOS technology**, featuring a 2-poly, 3-metal (2P3M) process.
+The circuit was implemented using the ON Semiconductor (formerly AMI) 0.5 µm CMOS technology.
 
-The laboratory design kit was provided by North Carolina State University.
+Technology and design kit information:
 
-- **Process:** ON Semiconductor (formerly AMI) 0.5 µm CMOS
-- **Process configuration:** 2P3M
+- **Technology:** ON Semiconductor (formerly AMI) 0.5 µm CMOS
+- **Metal stack:** 2 polysilicon layers and 3 metal layers (2P3M)
+- **Design kit:** NCSU design kit
 - **Device models:** BSIM3 SPICE models, `n8bn` run
 - **Design rules:** MOSIS scalable CMOS rules (SCMOS / SCMOS_SUBM)
 
-### EDA Tools and Workflow
+The design kit includes the technology files and verification rules used in the laboratory environment.
 
-The design was developed using the following tools:
+## EDA Tools and Workflow
+
+The design workflow used the following tools:
 
 - **Cadence Virtuoso** – schematic capture, circuit design, layout implementation, and simulation environment.
 - **Cadence Spectre** – circuit simulation.
-- **Cadence Assura** – physical verification and extraction:
-  - DRC (Design Rule Check)
-  - LVS (Layout Versus Schematic)
-  - EXT (Parasitic Extraction)
-    
+- **Cadence Assura** – physical verification and extraction, including DRC, LVS, and EXT.
+
 ## Circuit Architecture
 
-The implemented circuit consists of:
+The implemented circuit is based on a beta-multiplier current reference.
 
-- Beta-multiplier core
-- Bias generation network
-- PMOS cascode current mirror
-- Startup circuit
-- Dummy devices and layout structures
+The design includes:
 
-## Design and Implementation
+- Beta-multiplier core.
+- Bias generation circuitry.
+- PMOS cascode current mirror.
+- Start-up circuit to prevent the unwanted zero-current operating point.
+- Dummy devices for improved layout matching.
 
-The project includes transistor sizing, operating-point analysis, startup behavior, current-reference performance, and custom physical implementation.
+The target reference current was approximately 45 µA.
 
-The layout uses common-centroid and interdigitated placement techniques where appropriate, together with dummy devices and extensive contacts.
+## Design and Layout Implementation
 
-The reference resistor is implemented using an N-WELL resistor.
+The circuit was designed using a MOSFET channel length of 1.8 µm.
 
-## Simulation and Verification
+The resistor was implemented using an N-WELL structure.
 
-The design was evaluated through schematic-level and post-layout simulations.
+The physical layout uses matching-oriented techniques, including:
+
+- Common-centroid and interdigitated device placement.
+- Dummy devices.
+- Multiple contacts to improve electrical connections.
+- Extracted layout view for post-layout simulation.
+
+## Simulation Results
+
+Simulations were performed using Cadence Spectre.
 
 The main analyses include:
 
-- Output reference current
-- Output resistance
-- Startup transient behavior
-- Temperature dependence
-- Supply sensitivity
-- Schematic versus post-layout comparison
+- DC operating point and reference current.
+- Start-up behavior.
+- Temperature dependence.
+- Supply-voltage sensitivity.
+- Load and compliance behavior.
+- Output characteristics.
 
-LVS was performed using Assura and passed.
+Both schematic-level and post-layout results were examined where available.
 
-## Key Results
+### Reference Current
 
-| Parameter | Result |
+| Simulation | Reference current |
 |---|---:|
-| Target reference current | ≈ 45 µA |
-| Schematic reference current | ≈ 45.46 µA |
-| Post-layout reference current | ≈ 42.3 µA |
-| LVS | Passed |
+| Schematic | 45.456 µA |
+| Post-layout | Approximately 42.3 µA |
 
-The post-layout current differs from the schematic result due to the effects introduced by physical implementation and parasitics.
+The post-layout current is approximately 7% lower than the schematic-level result.
+
+### Start-up Behavior
+
+The start-up simulations show the transition from the initial zero-current condition to the intended operating point.
+
+The post-layout implementation exhibits a slightly slower start-up response than the schematic-level circuit.
+
+### Temperature Behavior
+
+The schematic-level reference current remains approximately 45 µA over the simulated temperature range from -20 °C to 80 °C.
+
+Post-layout temperature behavior was also investigated.
+
+### Supply and Load Behavior
+
+The simulations investigate the dependence of the reference current on supply voltage and output load conditions.
+
+The schematic-level current remains stable up to at least 3 V at the load in the simulated conditions.
+
+## Physical Verification
+
+Layout-versus-schematic verification was performed using Cadence Assura.
+
+**LVS verification passed**, confirming consistency between the layout and the reference schematic.
 
 ## Repository Contents
 
-- `specifications/` — Project requirements and laboratory specifications.
-- `schematic/` — Circuit schematic and simulation testbench.
-- `simulation/` — Schematic and post-layout simulation results.
-- `layout/` — Physical layout and extracted view.
-- `verification/` — Physical verification results.
-- `reports/` — Technical documentation and design analysis.
+```text
+beta-multiplier-current-reference/
+├── README.md
+├── schematic/
+├── simulation/
+│   └── plots/
+├── layout/
+└── verification/
+```
 
-## Notes
+## Notes and Limitations
 
-The original Cadence design database is not included. The repository therefore documents the design process and results but does not claim complete end-to-end reproducibility.
+This repository contains selected design documentation, simulation results, layout views, and verification evidence.
+
+The original Cadence OpenAccess design database is not included. Therefore, the repository does not provide a complete end-to-end reproducible design environment.
+
+Technology files, proprietary device models, and other restricted design-kit materials are not redistributed.
