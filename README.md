@@ -19,14 +19,12 @@ My background includes academic and project experience in analog circuit design,
 
 Projects will be added as they are developed and documented.
 
-## Beta-Multiplier Current Reference (Previous Experience from University coursework) 
-
-**Technology:** ON Semiconductor (AMI) 0.5 µm CMOS
-
-Design and physical implementation of a CMOS beta-multiplier current reference, including bias generation, start-up circuitry, a PMOS cascode current mirror, schematic and post-layout simulations, and LVS verification.
-
-[View project](beta-multiplier-current-reference/README.md)
-
+## Previous Experience
+- Designed using Cadence Virtuoso in a 0.5 µm CMOS technology.
+- Transistor sizing, startup circuit design, and bias current analysis.
+- Full-custom layout with common-centroid placement and dummy devices.
+- DRC and LVS verification, including post-layout analysis.
+  
 ## Documentation
 
 Each completed project will include its specifications, design methodology, simulation results, verification evidence, and layout documentation where applicable.
