@@ -1,12 +1,12 @@
 # Analog IC Design Portfolio
 
-Portfolio of analog and mixed-signal integrated circuit design projects, covering circuit design, simulation, verification, and full-custom layout.
+Portfolio of analog and mixed-signal integrated circuit design projects, covering circuit design, simulation, physical verification, and full-custom layout.
 
 ## About
 
 This repository documents my work and development in Analog IC Design, with a focus on analog building blocks, power management circuits, and mixed-signal systems.
 
-My background includes academic and project experience in analog circuit design, current sensing, CMOS current references, and full-custom IC layout.
+My experience includes academic coursework and independent design projects involving transistor-level circuit design, bias generation, current references, circuit simulation, and full-custom CMOS layout.
 
 ## Tools & Technologies
 
@@ -17,14 +17,26 @@ My background includes academic and project experience in analog circuit design,
 
 ## Projects
 
-Projects will be added as they are developed and documented.
+### Current and Independent Design Projects
 
-## Previous Experience
-- Designed using Cadence Virtuoso in a 0.5 µm CMOS technology.
-- Transistor sizing, startup circuit design, and bias current analysis.
-- Full-custom layout with common-centroid placement and dummy devices.
-- DRC and LVS verification, including post-layout analysis.
-  
+#### Two-Stage OTA
+
+Design and analysis of a two-stage operational transconductance amplifier using a modern open-source CMOS design environment.
+
+[View project](projects/two-stage-OTA/README.md)
+
+### Previous Academic Projects
+
+#### Beta-Multiplier Current Reference
+
+Academic project developed as part of the Analog Integrated Circuits course at Politecnico di Torino.
+
+The circuit was designed and implemented using Cadence Virtuoso and a 0.5 µm ON Semiconductor (formerly AMI) CMOS technology, with a different design environment and technology from the other projects in this portfolio.
+
+The project includes transistor-level design, startup circuit implementation, full-custom layout, post-layout simulation, and LVS verification using Cadence Assura.
+
+[View project](projects/beta-multiplier-current-reference/README.md)
+
 ## Documentation
 
-Each completed project will include its specifications, design methodology, simulation results, verification evidence, and layout documentation where applicable.
+Each project is documented according to its scope and development environment. Documentation includes relevant design information, methodology, simulation results, layout details, and physical verification evidence where available.
