@@ -7,7 +7,12 @@ This section collects analog and mixed-signal integrated circuit design projects
 ### Two-Stage OTA
 A two-stage Miller-compensated operational transconductance amplifier designed in the SKY130A technology.
 
-### Beta-Multiplier Current Reference
-A CMOS beta-multiplier current reference designed using the ON Semiconductor (formerly AMI) 0.5 µm 2P3M technology. The project includes bias generation, a PMOS cascode current mirror, startup circuitry, custom layout, and post-layout verification.
+## Beta-Multiplier Current Reference
+
+**Technology:** ON Semiconductor (AMI) 0.5 µm CMOS
+
+Design and physical implementation of a CMOS beta-multiplier current reference, including bias generation, start-up circuitry, a PMOS cascode current mirror, schematic and post-layout simulations, and LVS verification.
+
+[View project](beta-multiplier-current-reference/README.md)
 
 
